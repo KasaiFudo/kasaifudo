@@ -1,14 +1,16 @@
-## 🚀 Hi, I'm Matvey Katkov
+## Hi, I'm Matvei Katkov 👋
 
-Unity / C# developer focused on **gameplay systems, AI and experimental mechanics**.
+**Middle Unity Developer** · remote · UTC+3
 
-I enjoy building small but complete projects where I can explore:
-- physics-based interactions
-- AI & simple neural networks
-- algorithms and clean code architecture
-- unconventional or playful game mechanics
+I build gameplay systems and game architecture, from prototype to release.
 
-I also run D&D streams, tabletop games and other games — which helps a lot with communication, improvisation, and teamwork.
+- **10+ games** made at Immortals Games for the studio and for external clients: card and board games, hex strategy, arcade shooters, interactive stories
+- **Led a team of 2 developers** and ran code reviews
+- Built a **neural-network AI opponent** for backgammon with reinforcement learning (TD-Gammon approach), then kept improving it
+- **Released Pass or Blast solo**: an online multiplayer arcade game with my own game server (Google Play, December 2026)
+- Use AI assistants (Claude Code) every day: I set the tasks, then review and test the result
+
+Off the clock I run D&D streams and tabletop games, which helps a lot with communication and teamwork.
 
 <div align="center">
   <img src="assets/Animated-avatar.gif" width="300"/>
@@ -16,58 +18,26 @@ I also run D&D streams, tabletop games and other games — which helps a lot wit
 
 ---
 
-## 🧩 Projects
+## 🎮 Pass or Blast
 
-### Main
+Online top-down arcade for up to 10 players: run around the map and pass a bomb with a burning fuse before it blows up.
 
--**[Dynamic UI Panels — Unity Package](https://github.com/KasaiFudo/DynamicPanels)**  
-  Data-driven UI system for building dynamic panels at runtime.
+- Unity client and my own game server
+- Matchmaking, leagues with reputation, in-game chat, loot and gadgets on the maps
+- Progress tied to the player's Google account
+- Closed test with a group of testers, released on Google Play on December 7, 2026. Steam version in progress
 
-- Runtime panel generation based on data context
-- Flexible data binding via `IDataContext`
-- Conditional field visibility
-- Extensible field & renderer system
-- Designed for tools, debug panels, and in-game editors
-
--**[Responsive Orientation UI — Unity Package](https://github.com/KasaiFudo/ScreenOrientation)**  
-  Runtime system for handling portrait / landscape UI transitions.
-
-- Automatic orientation detection
-- Smooth animated layout transitions
-- Debounce handling for rapid rotation changes
-- Runtime component discovery
-- Built-in update service prefab
-- Editor tools for testing and configuration
-
-### Archive - ⚠️ Legacy projects
-
-- **[Mini Pinball](https://taimas-tavern.itch.io/mini-pinball)**  
-  A modern reinterpretation of classic pinball mechanics.  
-  → Physics tuning, scoring systems, moment-to-moment game feel 
-  → [Repository](https://github.com/KasaiFudo/MiniPinball)
-
-- **[Endless Terrain Map Generation](https://github.com/KasaiFudo/EndlessMapGeneration)**  
-  Procedural infinite world generation built as a learning project.  
-  → Chunk systems, noise-based generation, performance considerations
-
-- **[Tower Defence](https://github.com/KasaiFudo/TowerDefence)**  
-  Minimalistic tower defense prototype focused on clean architecture.  
-  → Reusable systems, enemy waves, progression logic
-
-- **[NeuralNetworkBalls](https://github.com/KasaiFudo/NeuralNetworkBalls)**  
-  Early experiment with self-learning agents navigating toward a target.  
-  → Simple neural networks, emergent behavior, visualization
-
-New projects appear here over time 👀
+👉 [Google Play](https://play.google.com/store/apps/details?id=com.taimatavern.passorblast)
 
 ---
 
-## 🧠 Professional Experience (Selected)
+## 🧠 Professional Experience
 
-**Unity Developer** — commercial and experimental projects  
-Casual games, mobile & web platforms
+**Immortals Games** · Unity Developer (remote) · 2023 – December 2026
 
-- **Prank Shooter Nerf** *(Yandex Games)* — *First commercial project*  
+Selected games I worked on:
+
+- **Prank Shooter Nerf** *(Yandex Games)*  
   👉 https://yandex.com/games/app/352212  
   Gameplay systems, meta-progression (rewards, skins, chests), boss fights, level flow
 
@@ -87,43 +57,39 @@ Casual games, mobile & web platforms
   👉 https://play.google.com/store/apps/details?id=com.vesna.cards.durak  
   Classic card game, AI opponents (2–6 players), tournament mode, statistics tracking
 
-- **Backgammon** *(Google Play — in progress)*  
-  *(Link will be added once published)*  
-  Short & long modes, AI with multiple difficulty levels, learning-focused design
+- **Backgammon** *(Google Play, in development)*  
+  Short and long modes, neural-network AI with multiple difficulty levels
+
+---
+
+## 🧩 Unity Packages & Pet Projects
+
+### Unity packages
+
+- **[Dynamic UI Panels](https://github.com/KasaiFudo/DynamicPanels)**: data-driven UI system for building panels at runtime  
+  Data binding via `IDataContext`, conditional field visibility, extensible field and renderer system. Made for tools, debug panels and in-game editors
+
+- **[Responsive Orientation UI](https://github.com/KasaiFudo/ScreenOrientation)**: portrait / landscape UI transitions at runtime  
+  Automatic orientation detection, animated layout transitions, debounce for rapid rotation, editor tools for testing
+
+### Archive ⚠️ legacy projects
+
+- **[Mini Pinball](https://taimas-tavern.itch.io/mini-pinball)**: classic pinball reimagined. Physics tuning, scoring, game feel. [Repository](https://github.com/KasaiFudo/MiniPinball)
+- **[Endless Terrain Map Generation](https://github.com/KasaiFudo/EndlessMapGeneration)**: procedural infinite world with chunks and noise-based generation
+- **[Tower Defence](https://github.com/KasaiFudo/TowerDefence)**: minimal tower defense prototype focused on clean architecture
+- **[NeuralNetworkBalls](https://github.com/KasaiFudo/NeuralNetworkBalls)**: early experiment with self-learning agents moving toward a target
 
 ---
 
 ## 🛠 Tech Stack
 
-### Core
-- Unity (2D / 3D)
-- C#
-- SOLID
-- OOP
-
-### Gameplay & Systems
-- Meta-progression systems (upgrades, rewards, cosmetics)
-- AI opponents with multiple difficulty levels
-- Physics-based interactions & gunplay feel
-- Destruction and feedback systems
-- State machines and event-driven logic
-- And other
-
-### Tools & Workflow
-- Unity Package Manager (custom packages)
-- Git / GitHub
-- JetBrains Rider
-- JetBrains PyCharm
-- Visual Studio
-- Photoshop
-- Blender3D
-- Debugging & profiling
-- Iterative prototyping and live updates
-
-### Platforms
-- Web (Unity WebGL / Yandex Games)
-- Mobile (Android, Google Play)
-- PC (Windows)
+- **Core:** Unity (2D / 3D), C#, OOP, SOLID
+- **Architecture:** VContainer, Zenject, ScriptableObjects, state machines, event-driven logic
+- **Async & assets:** UniTask, Addressables, DOTween
+- **Game AI:** FSM, Behavior Trees, reinforcement learning
+- **Online:** custom game server, matchmaking, leagues and ratings
+- **Tools:** Git / GitHub, Unity Package Manager, JetBrains Rider, Visual Studio, Photoshop, Blender, Claude Code
+- **Platforms:** Android (Google Play), Web (Unity WebGL / Yandex Games), PC (Windows)
 
 ---
 
