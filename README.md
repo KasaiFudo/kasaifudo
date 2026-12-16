@@ -55,7 +55,7 @@ Built 10+ games across genres for the studio and external clients: card and boar
 
 ### Archive ⚠️ legacy projects
 
-- **[Mini Pinball](https://taimas-tavern.itch.io/mini-pinball)**: classic pinball reimagined. Physics tuning, scoring, game feel. [Repository](https://github.com/KasaiFudo/MiniPinball)
+- **[Mini Pinball](https://github.com/KasaiFudo/MiniPinball)**: classic pinball reimagined. Physics tuning, scoring, game feel
 - **[Endless Terrain Map Generation](https://github.com/KasaiFudo/EndlessMapGeneration)**: procedural infinite world with chunks and noise-based generation
 - **[Tower Defence](https://github.com/KasaiFudo/TowerDefence)**: minimal tower defense prototype focused on clean architecture
 - **[NeuralNetworkBalls](https://github.com/KasaiFudo/NeuralNetworkBalls)**: early experiment with self-learning agents moving toward a target
