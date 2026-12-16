@@ -1,12 +1,12 @@
 ## Hi, I'm Matvei Katkov 👋
 
-**Middle Unity Developer** · remote · UTC+3
+**Middle Unity Developer** · remote · UTC+7
 
 I build gameplay systems and game architecture, from prototype to release.
 
 - **10+ games** made at Immortals Games for the studio and for external clients: card and board games, hex strategy, arcade shooters, interactive stories
 - **Led a team of 2 developers** and ran code reviews
-- Built a **neural-network AI opponent** for backgammon with reinforcement learning (TD-Gammon approach), then kept improving it
+- Built a **neural-network AI opponent** for a board game with reinforcement learning (TD-Gammon approach), then kept improving it
 - **Released Pass or Blast solo**: an online multiplayer arcade game with my own game server (Google Play, December 2026)
 - Use AI assistants (Claude Code) every day: I set the tasks, then review and test the result
 
@@ -35,30 +35,11 @@ Online top-down arcade for up to 10 players: run around the map and pass a bomb 
 
 **Immortals Games** · Unity Developer (remote) · 2023 – December 2026
 
-Selected games I worked on:
+Built 10+ games across genres for the studio and external clients: card and board games, hex strategy, arcade shooters, interactive stories, a third-person action prototype.
 
-- **Prank Shooter Nerf** *(Yandex Games)*  
-  👉 https://yandex.com/games/app/352212  
-  Gameplay systems, meta-progression (rewards, skins, chests), boss fights, level flow
-
-- **War of Regions** *(Yandex Games)*  
-  👉 https://yandex.com/games/app/456963  
-  Hex-based strategy, JSON-driven procedural map generation, upgrade systems, card progression
-
-- **Bob the Caveman** *(Yandex Games)*  
-  👉 https://yandex.com/games/app/391490  
-  Story-driven core with multiple modes: Arcade (shooter), Farm (simulation), Cave (customization)
-
-- **Combat Helicopter** *(Yandex Games)*  
-  👉 https://yandex.com/games/app/414183  
-  Action shooter, gunplay feel, weapon upgrades, destruction systems, cosmetics
-
-- **Durak** *(Google Play)*  
-  👉 https://play.google.com/store/apps/details?id=com.vesna.cards.durak  
-  Classic card game, AI opponents (2–6 players), tournament mode, statistics tracking
-
-- **Backgammon** *(Google Play, in development)*  
-  Short and long modes, neural-network AI with multiple difficulty levels
+- Designed gameplay architecture with VContainer / Zenject, UniTask, Addressables
+- Built a reinforcement-learning AI opponent for a board game, plus FSM and Behavior Tree AI for other titles
+- Led two developers and ran code reviews
 
 ---
 
